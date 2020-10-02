@@ -130,10 +130,6 @@ url, then:
 
 - [Rollup.js](https://rollupjs.org/guide/en)
 
-#### Styleguide
-
-- [React Styleguidist](https://react-styleguidist.js.org/)
-
 #### Testing
 
 - [Jasmine Matchers](https://github.com/JamieMason/Jasmine-Matchers)
